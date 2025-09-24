@@ -187,6 +187,7 @@ app.get("/api/callback", async (req, res) => {
     // URL 编码后传递给前端
     const encodedTokenData = encodeURIComponent(JSON.stringify(tokenData));
     const redirectUrl = `${FRONTEND_URL}/auth/success?token_data=${encodedTokenData}`;
+    console.log(redirectUrl);
 
     console.log(`🔄 重定向到前端: ${FRONTEND_URL}/auth/success`);
     res.redirect(redirectUrl);
